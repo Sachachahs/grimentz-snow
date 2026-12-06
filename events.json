@@ -1,0 +1,16 @@
+[
+ {
+  "id": "avalanche-2026-11-28T16:57",
+  "type": "avalanche",
+  "title": "Danger d'avalanche modifié",
+  "body": "Niveau 2 (Limité)",
+  "at": "2026-11-28T16:57"
+ },
+ {
+  "id": "opening-2026-11-28T16:57",
+  "type": "opening",
+  "title": "La station est ouverte",
+  "body": "11 / 21 remontées ouvertes",
+  "at": "2026-11-28T16:57"
+ }
+]
