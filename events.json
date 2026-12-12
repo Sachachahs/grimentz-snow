@@ -1,0 +1,30 @@
+[
+ {
+  "id": "avalanche-2026-11-28T16:57",
+  "type": "avalanche",
+  "title": "Danger d'avalanche modifié",
+  "body": "Niveau 2 (Limité)",
+  "at": "2026-11-28T16:57"
+ },
+ {
+  "id": "opening-2026-11-28T16:57",
+  "type": "opening",
+  "title": "La station est ouverte",
+  "body": "11 / 21 remontées ouvertes",
+  "at": "2026-11-28T16:57"
+ },
+ {
+  "id": "heavy_forecast-2026-12-09T11:28",
+  "type": "heavy_forecast",
+  "title": "Forte chute de neige prévue",
+  "body": "≈ 20 cm prévus en 48 h à 2895 m (estimation MétéoSuisse)",
+  "at": "2026-12-09T11:28"
+ },
+ {
+  "id": "heavy_forecast-2026-12-09T14:46",
+  "type": "heavy_forecast",
+  "title": "Forte chute de neige prévue",
+  "body": "≈ 20 cm prévus en 48 h à 2895 m (estimation MétéoSuisse)",
+  "at": "2026-12-09T14:46"
+ }
+]
