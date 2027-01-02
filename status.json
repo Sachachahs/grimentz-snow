@@ -1,0 +1,17 @@
+{
+ "generated_at": "2027-01-02T15:28:53",
+ "meteoswiss": {
+  "ok": true,
+  "error": null,
+  "run": "2027-01-02T15:00:00"
+ },
+ "station": {
+  "ok": false,
+  "error": "Erreur HTTP 403",
+  "schedule": true
+ },
+ "webcams": {
+  "ok": 7,
+  "total": 7
+ }
+}
